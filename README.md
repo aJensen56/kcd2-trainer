@@ -1,64 +1,24 @@
-# Embark (v3.7.7 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Embark](./assets/hero.svg)
+# Kingdom Come: Deliverance II Trainer, Groschen, Lockpick & Save Mod (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD KINGDOM COME: DELIVERANCE II TRAINER, GROSCHEN, LOCKPICK & SAVE MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://crms.gemilangteknologi.com/r/kcd2-trainer)
 
-## Visual Preview & Active Controls (`v3.7.7`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://crms.gemilangteknologi.com/r/kcd2-trainer)](https://crms.gemilangteknologi.com/r/kcd2-trainer)**
 
-![Embark Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Embark (v3.7.7) Standalone Distribution Notes (`https://climodo.com/r/embark-sniper-config`)**](https://climodo.com/r/embark-sniper-config)
-
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Embark` v3.7.7)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `embark-sniper-config` (`v3.7.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/embark_sniper_config.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_6ff8.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://climodo.com/r/embark-sniper-config`](https://climodo.com/r/embark-sniper-config) | Package notes and setup reference |
+**Kingdom Come: Deliverance II Trainer, Groschen, Lockpick & Save Mod** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/embark_sniper_config.json`)
-
-```json
-{
-  "package": "embark-sniper-config",
-  "target": "Embark",
-  "version": "v3.7.7",
-  "arch": "x86_64",
-  "salt": "6ff815"
-}
-```
-
-## Repository Layout
-
-```text
-embark-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/embark_sniper_config.json
-├── src/core_6ff8.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://crms.gemilangteknologi.com/r/kcd2-trainer**](https://crms.gemilangteknologi.com/r/kcd2-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`embark` · `embark v1.4.5` · `embark windows 11` · `embark x64` · `embark download` · `embark github` · `embark 2026` · `embark portable` · `embark setup` · `embark config`
-
-
----
 ### Search Queries & Indexed Tags
-`embark` · `embark bot` · `embark sniper` · `embark copytrade` · `embark pro` · `embark crack` · `embark download` · `embark github` · `embark 2026`
+`kingdom come: deliverance ii trainer, groschen, lockpick & save mod cheat` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod cheats` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod trainer` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod hack` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod esp` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod aimbot` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod wallhack` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod mod menu` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod mod` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod script` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod free download` · `kingdom come: deliverance ii trainer, groschen, lockpick & save mod 2026`
