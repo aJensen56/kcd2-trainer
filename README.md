@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Embark (v3.7.7) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Embark (v3.7.7) Standalone Distribution Notes (`https://climodo.com/r/embark-sniper-config`)**](https://climodo.com/r/embark-sniper-config)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -23,7 +23,7 @@
 | **Package** | `embark-sniper-config` (`v3.7.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/embark_sniper_config.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_6ff8.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://climodo.com/r/embark-sniper-config`](https://climodo.com/r/embark-sniper-config) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ embark-sniper-config/
 ## Indexed Queries & Topics
 
 `embark` · `embark v1.4.5` · `embark windows 11` · `embark x64` · `embark download` · `embark github` · `embark 2026` · `embark portable` · `embark setup` · `embark config`
+
+
+---
+### Search Queries & Indexed Tags
+`embark` · `embark bot` · `embark sniper` · `embark copytrade` · `embark pro` · `embark crack` · `embark download` · `embark github` · `embark 2026`
